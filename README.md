@@ -68,6 +68,7 @@
 ### 1️⃣ 一键运行（推荐）
 
 ```bash
+apt update && apt install curl sudo -y
 bash <(curl -fsSL https://raw.githubusercontent.com/hiapb/hia-realm/main/install.sh)
 ```
 
